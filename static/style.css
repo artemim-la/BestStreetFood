@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Unbounded:wght@200..900&display=swap');
+body{
+    font-family: Rubik;
+    background: linear-gradient(90deg, #5700FF  0%,  #18FF00 100%);
+}
+.navbar .navbar-nav .nav-item .nav-link{
+    color: white;
+}
+.navbar .navbar-nav .nav-item .nav-link.active{
+    color: #5700FF;
+}
+.navbar-brand img{
+    width: 40px;
+}
+.navbar-toggler{
+    background-color: #5700FF;
+    color: black;
+}
+.nav-right{
+    color: rgb(244, 217, 217);
+    background: linear-gradient(270deg, #5700FF  0%,  #18FF00 100%);
+}
+.card{
+    color: rgb(244, 217, 217);
+    background: linear-gradient(270deg, #5700FF  0%,  #18FF00 100%);
+}
+.card-body a{
+    text-decoration: none;
+    color: rgb(244, 217, 217);
+}
+.slide-text,
+.footer-text{
+    color: rgb(244, 217, 217);
+    margin: auto auto;
+}
+
+footer{
+     background: linear-gradient(270deg, #5700FF  0%,  #18FF00 100%);
+}
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+p{
+   color: rgb(244, 217, 217); 
+}
+.phone-anime{
+    animation: myAnime 2s ease 0s infinite normal forwards;
+}
+.btn-dark{
+     background: linear-gradient(270deg, #5700FF  0%,  #18FF00 100%);
+}
+@keyframes myAnime{
+    0%,
+    100%{
+        transform: translateX(0%);
+        transform-origin: 50% 50%;
+    }
+    15%{
+        transform: translateX(-30px) rotate(-6deg);
+    }
+    30%{
+        transform: translateX(15px) rotate(6deg);
+    }
+    45%{
+        transform: translateX(-15px) rotate(-3.6deg);
+    }
+    60%{
+        transform: translateX(9px) rotate(2.5deg);
+    }
+    75%{
+        transform: translateX(-6px) rotate(1.2deg);
+    }
+}
+
+
+@media(max-width: 750px){
+    .carousel-indicators{
+        display: none;
+    }
+}
+h1{
+    color:  rgb(244, 217, 217) ;
+}
+.adres{
+    border: dashed;
+    border-color:  rgb(244, 217, 217);
+}
